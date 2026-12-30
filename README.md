@@ -12,9 +12,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: romeriik2@gmail.com
 - ⚡ Fun fact: i am 6 2 and absolutly bad at basketball
 -->
-- 🔭 I’m currently working on NFQ Spain, as AI engineer
-- 🌱 I’m currently learning applied AI, in the UC3M
-- 👯 I’m looking to collaborate on every AI project that catch my sight, i am in love with it
-- 💬 Ask me about anything! I cant promise anything, but if i can help, i will
-- 📫 How to reach me: romeriik2@gmail.com
-- ⚡ Fun fact: i am 6 2 and absolutly bad at basketball
+yo whatsup
